@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+
+}
+    .kod1{
+        width: 100%;
+        height: 100vh;
+        background-color: green;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .kod2{
+        display: flex;
+        width: 400px;
+        height: 300px;
+        background-color: #fff;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+    }
+    .kod3{
+        width: 300px;
+        height: 40px;
+        background-color: antiquewhite;
+        margin-top: 10px;
+        border: none;
+    }
+    .kod4{
+        width: 300px;
+        height: 40px;
+        background-color: chartreuse;
+        margin-top: 10px;
+        border: none;
+    }
+    .kod5{
+        
+    }
+    
